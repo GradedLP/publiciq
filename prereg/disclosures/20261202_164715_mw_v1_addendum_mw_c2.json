@@ -1,0 +1,68 @@
+{
+ "addendum_hash": "sha256:899220fa99de903f288a4a2021cfcfbb3e4d5ba933c0bd5b1af4db7c311e81fc",
+ "addendum_hash_recipe": {
+  "canonicalization": "RFC-8785 JCS (jcs.canonicalize)",
+  "digest": "sha256",
+  "excluded_fields": [
+   "addendum_hash"
+  ],
+  "independent_recipe": "python -c \"import json,hashlib,jcs;d=json.load(open('<this file>'));d.pop('addendum_hash');print('sha256:'+hashlib.sha256(jcs.canonicalize(d)).hexdigest())\"",
+  "tooling": "prereg_common/prereg_hash.py"
+ },
+ "amendment_rule": "Sealed before the first MARKET freeze it governs. Any further change is another dated addendum.",
+ "artifact": "prereg_addendum_standing_standard",
+ "cites": {
+  "standing_acceptance_standard_mw_v1": {
+   "addendum_hash": "sha256:15f28985adf632bc8ca3232eb31ecc61c8255ef86aa1ab7b21310eb2326fdb7b",
+   "artifact": "prereg/disclosures/20260921_135454_standing_acceptance_standard_mw_v1_sealed.json"
+  },
+  "standing_acceptance_standard_mw_v1_1": {
+   "addendum_hash": "sha256:4ebf3cda4bb8fd4f01f90638fc847f5be74e91baddcc63e4c3e0cbc799311e3e",
+   "artifact": "prereg/disclosures/20260923_205507_standing_acceptance_standard_mw_v1_1_sealed.json"
+  }
+ },
+ "effective_from_anchor_day": "2026-12-02",
+ "issued_utc": "2026-12-02T16:47:15Z",
+ "model": {
+  "abstains": "MW-C2 writes no row for a coin with fewer than min_own_windows usable own windows or without sigma_now. Abstentions are never counted.",
+  "constants": {
+   "beta": 0.5,
+   "clip": [
+    0.25,
+    4.0
+   ],
+   "min_own_windows": 200,
+   "min_pool_windows": 1000,
+   "own_weight": 0.5,
+   "sigma_days": 30,
+   "sigma_floor": 0.0001
+  },
+  "model_id": "MW-C2",
+  "storage": "its own table (mw_c2) and record_id, joined to the champion row by source_record_id; the champion rows' published hashes are untouched.",
+  "what": "For each coin at each MARKET freeze, take the SAME trailing 14-day windows MW-B1 counts. Give each window the volatility that prevailed when it started, sigma(s) = sqrt(mean of the 30 daily Parkinson variances ln(h/l)^2/(4 ln 2) ending on day s), floored at 1e-4 and undefined unless all 30 candles exist. Today's volatility sigma_now = the same estimator ending on the last closed day. Each window's larger excursion m_s = max(U_s, D_s) is rescaled by r_s = clip(sigma_now / sigma(s), 0.25, 4) ^ beta; a symmetric band of half-width w breaks in that window if m_s * r_s > w. own(w) = share of the coin's own windows that break; pool(w) = share of every OTHER coin frozen the same day whose windows break, each rescaled with THIS coin's sigma_now and THAT window's own sigma(s). p(w) = own_weight * own(w) + (1 - own_weight) * pool(w); pool falls back to own when fewer than min_pool other windows exist. Widths +/-5%, +/-15%, +/-35%."
+ },
+ "promotion_rule": {
+  "ci": 0.95,
+  "min_days": 120,
+  "min_skill": 0.05,
+  "seed_offset": 37,
+  "text": "MW-C2 replaces MW-B1 as the headline only if, over >= min_days matured freeze days counted from effective_from_anchor_day and counting ONLY MW-C2 rows published in a pre-window MARKET manifest, its paired Brier skill vs MW-B1 at the +/-15% width (1 - Brier(MW-C2) / Brier(MW-B1) over the same rows) is >= min_skill with the moving-block 95% CI (whole freeze days, the standard's block_days and resamples, seed = the standard's seed + seed_offset) entirely above 0, AND it is not worse (point estimate) at +/-5% or +/-35%. Identical thresholds to MW-H1's. A promotion is a new sealed model version, never back-applied, and is announced by a dated disclosure."
+ },
+ "provenance_disclosed": {
+  "beta": "In research, beta was chosen each month by walk-forward from {0, 0.25, 0.5, 0.75, 1}; it was 0.5 in every month from 2025-08 to 2026-09 (and 0.75 earlier). Here it is FIXED at 0.5 and cannot be changed without another dated addendum.",
+  "bias_warning": "MW-C2 was NOT among the candidates fixed before the first results. It was added by amendment 1 (commit db4d197) AFTER the pre-specified candidates had all failed the protocol's bar, because those results showed full volatility scaling over-reacting. Its historical result is therefore weaker evidence than a pre-specified one, and nothing about it is claimed on the strength of history.",
+  "historical_result": "Skill vs MW-B1 over 18,922 coin-days (14-day moving-block bootstrap over days, 95% CI): +/-5% +0.21 [+0.12, +0.31]; +/-15% +0.07 [+0.01, +0.13]; +/-35% +0.01 [-0.02, +0.04] (with monthly walk-forward beta). Descriptive only.",
+  "research": "GradedLP private research record research/market_weather_c1 (protocol committed 2026-12-02 before any result, commit 19f1332). Walk-forward on Coinbase daily candles for 22 coins, evaluation anchor days 2023-01-01 to 2026-09-06; NO data from 2026-09-21 onward (the live Market Weather record) was used for fitting or evaluation."
+ },
+ "scope": "market-weather",
+ "stamp": "20261202_164715_mw_v1_addendum_mw_c2",
+ "standard_id": "standing_acceptance_standard_mw_v1",
+ "title": "Market Weather addendum: a third challenger, MW-C2 (pooled, partly volatility-conditioned windows), published before its windows open",
+ "what_changes": {
+  "outcomes": "MW-C2's values ride alongside the champion row in the published outcomes (c2_p_w05, c2_p_w15, c2_p_w35), never inside its hashed fields.",
+  "publication": "From effective_from_anchor_day (filled in at seal: the day of sealing, whose 23:50Z freeze is the first), every MW-C2 row is published in that day's MARKET pre-registration manifest under challengers.MW-C2, with its own batch_root and per-row prediction_hash, before its window opens. The public verifier (verifier/verify_manifest.py) checks those rows like every challenger's.",
+  "reporting": "Every MARKET verdict reports MW-C2 beside MW-B1 per width and reports its promotion test below, pass or not. MW-C2 has no effect on any verdict."
+ },
+ "what_does_not_change": "MW-B1 (the headline and the only model judged by the mw_v1 verdict rule), its published rows and hashes, the range grid and Check my range, MW-IV1, MW-H1 and its promotion test, the POOLS stream, every family addendum, and every earlier verdict.",
+ "why": "Market Weather verdict 2 (2026-12-01) read EVIDENCE AGAINST at the +/-35% width on both streams. An independent review the next day advised keeping MW-B1 as the headline, not promoting MW-H1 early, and researching a conditional model with walk-forward testing before running it prospectively. MW-C2 comes out of that research. It is added as a CHALLENGER only: it changes nothing about MW-B1, its published rows, the grid, the verdict rule, MW-IV1, MW-H1 or MW-H1's promotion test."
+}
