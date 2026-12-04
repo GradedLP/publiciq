@@ -1,0 +1,253 @@
+{
+  "addendum_hash": "sha256:a4bb21b8716ba854528a71e5d082dd66146be69c284735fda6d7c4cb67dd4318",
+  "addendum_hash_recipe": {
+    "canonicalization": "RFC-8785 JCS (jcs.canonicalize)",
+    "digest": "sha256",
+    "excluded_fields": [
+      "addendum_hash"
+    ],
+    "independent_recipe": "python -c \"import json,hashlib,jcs;d=json.load(open('<this file>'));d.pop('addendum_hash');print('sha256:'+hashlib.sha256(jcs.canonicalize(d)).hexdigest())\""
+  },
+  "artifact": "prereg_market_weather_grid_verdict",
+  "chain": "market-weather",
+  "cites_family_addendum": {
+    "addendum_hash": "sha256:3680f6513dbdd712ea738f49a6cdc762ae2e77087ba196d54ae375c85449a740",
+    "artifact": "prereg/disclosures/20260928_162719_breach_probability_family_addendum_1_confident_calls.json"
+  },
+  "cites_standard": "prereg/disclosures/20260924_153852_standing_acceptance_standard_mw_grid_v1_sealed.json",
+  "cites_standard_hash": "sha256:5fd224392408673a6af303fe1b7f575041f2479fd3cba4135e48f74473fa3bf5",
+  "grids_judged": {
+    "2026-09-24": "6acda552b5ce98480e3d85348310dd993194179f79f697c00f140967a518eed0",
+    "2026-09-25": "92d71e4709768f4cdff38361433467091c97d3a6b66ef9aed44d8b7eecb2ea9f",
+    "2026-09-26": "45e88b43a1c59153a5848980bfd7b5020b7f15903e534b40538f9b501f34e61e",
+    "2026-09-27": "5a8498de949c0270bf4413e6ce780ae095a8e958712970e0438fc92b4a9528c6",
+    "2026-09-28": "f7794670b7b446739f841b76807afc7069d0de080c9ca7f36c16d63f31f0cc12",
+    "2026-09-29": "408b340011fa2ec35854b7eccfe414c35e66da86874668db0a5af347c908c89d",
+    "2026-09-30": "ede199a19c93c687c9a72ed6ec51efe3f0223ac05a2ae77aa467748baf9ec73b",
+    "2026-10-01": "782bb031f3952cee8f338de3c78a3c4f1090516d12f9fa3909e42050a32b78aa",
+    "2026-10-02": "54551a3bb6bb0e5adff256cf72b34b56cfd5051ae89f076efb946c646cb96dbe",
+    "2026-10-03": "9a0c95846ec1849cf272bf8124b4e178870b2303284d6bf33671ccdd8d03b389",
+    "2026-10-04": "1f600905f55ddff7c29f228f47948f986fee33c9cc2e57b496657132e8f406c6",
+    "2026-10-05": "a3bb6407fa585afc150f99d0b3cc0e9377fe17ebef1494b93731625b2e395ff3",
+    "2026-10-06": "b92d2f020981926d743d7916443997e32ce3a729aa0f0f548ffc662fe4f42df9",
+    "2026-10-07": "4a86341e9de7321fe1947ddb76ed200b02487c662a743ab01616dbafe19408f9",
+    "2026-10-08": "97e124b4c51e77440b0c5764f68c7e0282e8033dd41bd0a41bb95974251d4a05",
+    "2026-10-09": "ca36c6ce4aa844c91465438158eede289f993c96c11b3a2c41ad718ed5a80e19",
+    "2026-10-10": "e8217b691058f9cbf9631c7039d878ec76f046a7a3387204d2adabd425077cec",
+    "2026-10-11": "0ab54f57da9373c3c235ee53fae48b279c13629ca1ddcec91dcd9e12ac4e8193",
+    "2026-10-12": "733f3f9e77df5958a6de7a4150f56dd1766a9a3a8a0bbcd9d0436ae40a51c5bf",
+    "2026-10-13": "904ba34820b61517f9f070b825acd92554a1d21ca9e4222433077fc1a951001c",
+    "2026-10-14": "e820d16c78caf498097c407886b6190b47bd7ccd2ea32c9b00a61d75b2e1c5cf",
+    "2026-10-15": "a1b28a4d42196191daf32dda0c52ca2bf89c547dae348d0aaa5797574d617b13",
+    "2026-10-16": "65dd4e52f918d7d226830f5fddb7e71f9ab258f35ec31368152eb3f2e5137d6d",
+    "2026-10-17": "a04c3472f5f58aea5775ff2d401101d768994d8aeb162392cdc2e26b6dccfba7",
+    "2026-10-18": "a9841bfbdfa093422c21ead34d032f9884fd674a51cc2d02af0429fb3265fd56",
+    "2026-10-19": "4d4271981a6c822c4d9f3083f531719992d633e4caac66bc7ce178699f5eae98",
+    "2026-10-20": "c1ad06feb3627fefb165f1b1c6abad38edc87713af2c0ceb42eee118eef1be9e",
+    "2026-10-21": "fe3e332f24e1a802ce9ff449d8ed457b81fc7988030ffd21a680a80d267ebf9e",
+    "2026-10-22": "143b45d89dab8a60307bdcad565f349908c347b479e99e04d6951de5a7632da1",
+    "2026-10-23": "8263f2047593d9992c6bc2689223a47ccde0a43e1ea767fc1bc3c6b6a5c26692",
+    "2026-10-24": "203518953eedbe8965c08f49dca98d2f973cd181c70ace08d141d68a3f337c33",
+    "2026-10-25": "3fe19ba9fd3076e1318bc1b83e5a466e6eead5051bd4bed35160da35c0e1ed17",
+    "2026-10-26": "bd846474355ae14c37a13fc932937ff9ea6506b3f54be42128fd5e73d43ba392",
+    "2026-10-27": "8ec8b4a8b0f4f689c24ce02e2692e506632ac070324204e291e60b2ca360802f",
+    "2026-10-28": "d61ed46076d06aaffcc8d94d1120f14829d8c2f3a415eae21dacafa17e489c38",
+    "2026-10-29": "5519b8576974692dfe4ccdcf650a50486c9a67f962e03951382d05285be58ba2",
+    "2026-10-30": "5a968bcab66c9adc099824a0d3985a8f7b9a9381c861cb682fa93900f8bf452f",
+    "2026-10-31": "9b3763d0ff940cf284fcb9bee9ac65b8d5897c20a68f33d45d44451735ae9f3d",
+    "2026-11-01": "ff99c7d88a1815c956b0bc70b1a6670a86efcab7406d3bdcfe19af8b32290f36",
+    "2026-11-02": "8675dd738983b3e308f31871f5450fb7fc3631e4b88942d28e7b98ae2b4b8cfa",
+    "2026-11-03": "2855ffa0754533a9d502ff829f7c21ac2cd2c124276d78fe02025478a89a646e",
+    "2026-11-04": "5bce9cbe7a8ccdd25527a792d9e07c8893a94428969f3fac6067eecdb0759fb2",
+    "2026-11-05": "9807f433238e478796dba87d2f40c00f1fe68be641437c32b911d2f1282b750b",
+    "2026-11-06": "342801d631ae64fbd67f29cde903b315e8794b1d2f6435eff6c7e932b96332c5",
+    "2026-11-07": "3a7ca137823ce944b0c811ddb3826436738f96444267dbf5e369b5cec015555e",
+    "2026-11-08": "a685d0295419973cd16970359f6e77d90faf29d6911f5ec750178d816990bd21",
+    "2026-11-10": "6c2b70ba0a8621d3669751c9960cafc64dfc2a9250b1ce01f1f0d7773c8ebd4e",
+    "2026-11-11": "bddafc844d06533833f49dc0d37c1a3eef5782c65c99b2cba2ce360ffc40b0a7",
+    "2026-11-12": "b7ebbb49b8a4ce57680677c3dc5c2e87d0b43e225f3d0974bb330eeb481f6120",
+    "2026-11-13": "6cc9b397e8a4a8f3a05e7c6281068b8619735a79c6743e76086de78d5d1b2637",
+    "2026-11-14": "8e247853cd937918a330fda633bef22c5fdacc723dba351ab64cdfcb14963d3b",
+    "2026-11-15": "71592314928f1b8dc1829f5f89c7e0d7261613432da2b15fac8d2ddd5ef8c182",
+    "2026-11-16": "8f5a6924e31ff02c33dc501964659541fbcfe7346e5fd5b116c4c9533093d721",
+    "2026-11-17": "7b181bfcb6c92b62192e39971420c7d6d2ab331a832914780e4579d8275cf579",
+    "2026-11-18": "6d6d44b92f9f87ec6ddd7099429a24393a0e993a433fd72475a2d39b34a901d1"
+  },
+  "issued_utc": "2026-12-04T01:10:01Z",
+  "k": 2,
+  "ledger_hash": "cce3036379305893eea1e7cf12e14a740c3e2e7e144bc05bf501e7b496ff5231",
+  "maturity_ts": 1796256000,
+  "maturity_utc": "2026-12-03T00:00:00Z",
+  "period": [
+    "2026-09-24",
+    "2026-11-18"
+  ],
+  "streams": {
+    "GRID": {
+      "confident_calls": {
+        "effective_from_freeze_day": "2026-09-29",
+        "groups": {
+          "p[0.0,0.2]": {
+            "confident_safe": {
+              "ci": [
+                -0.008,
+                0.0253
+              ],
+              "expected": 5.524,
+              "gap": 0.0035,
+              "n": 700,
+              "outcomes": 8
+            }
+          },
+          "p[0.8,1.0]": {
+            "confident_breach": {
+              "ci": [
+                0.0006,
+                0.0038
+              ],
+              "expected": 14583.91,
+              "gap": 0.0024,
+              "n": 14651,
+              "outcomes": 14619
+            }
+          }
+        },
+        "n_matured_days_since": 50
+      },
+      "deciding_condition": "p[0.4,0.6]: gap -0.101 (breaches LESS often than forecast), 99% CI [-0.179,-0.012]",
+      "groups": {
+        "p[0.0,0.2]": {
+          "brier": 0.05405,
+          "ci95": [
+            -0.085,
+            -0.0097
+          ],
+          "ci99": [
+            -0.0876,
+            0.0028
+          ],
+          "freq": 0.0548,
+          "gap": -0.0541,
+          "mean_p": 0.1048,
+          "n": 10684,
+          "n_informative": 9906
+        },
+        "p[0.2,0.4]": {
+          "brier": 0.15935,
+          "ci95": [
+            -0.193,
+            -0.0177
+          ],
+          "ci99": [
+            -0.2051,
+            0.0067
+          ],
+          "freq": 0.1811,
+          "gap": -0.1149,
+          "mean_p": 0.2959,
+          "n": 10266,
+          "n_informative": 10266
+        },
+        "p[0.4,0.6]": {
+          "brier": 0.24574,
+          "ci95": [
+            -0.1659,
+            -0.0262
+          ],
+          "ci99": [
+            -0.1791,
+            -0.012
+          ],
+          "freq": 0.3981,
+          "gap": -0.1006,
+          "mean_p": 0.4988,
+          "n": 11654,
+          "n_informative": 11654
+        },
+        "p[0.6,0.8]": {
+          "brier": 0.23137,
+          "ci95": [
+            -0.1188,
+            -0.0199
+          ],
+          "ci99": [
+            -0.1281,
+            -0.0082
+          ],
+          "freq": 0.6364,
+          "gap": -0.0675,
+          "mean_p": 0.7039,
+          "n": 15169,
+          "n_informative": 15169
+        },
+        "p[0.8,1.0]": {
+          "brier": 0.06045,
+          "ci95": [
+            -0.0309,
+            -0.0066
+          ],
+          "ci99": [
+            -0.0369,
+            -0.0047
+          ],
+          "freq": 0.9295,
+          "gap": -0.0157,
+          "mean_p": 0.9385,
+          "n": 43416,
+          "n_informative": 27298
+        }
+      },
+      "n_items": 91189,
+      "n_matured_days": 55,
+      "period": [
+        "2026-09-24",
+        "2026-11-18"
+      ],
+      "reported": {
+        "asymmetric": {
+          "ci95": [
+            -0.092,
+            -0.0228
+          ],
+          "gap": -0.0576,
+          "n_informative": 65326
+        },
+        "near_edge5-15%": {
+          "ci95": [
+            -0.1034,
+            0.0215
+          ],
+          "gap": -0.0417,
+          "n_informative": 29611
+        },
+        "near_edge<=5%": {
+          "ci95": [
+            -0.0673,
+            -0.0266
+          ],
+          "gap": -0.0442,
+          "n_informative": 28711
+        },
+        "near_edge>15%": {
+          "ci95": [
+            -0.1626,
+            -0.0635
+          ],
+          "gap": -0.115,
+          "n_informative": 15971
+        },
+        "symmetric": {
+          "ci95": [
+            -0.126,
+            0.0039
+          ],
+          "gap": -0.0645,
+          "n_informative": 8967
+        }
+      },
+      "standard_id": "standing_acceptance_standard_mw_grid_v1",
+      "stream": "GRID",
+      "verdict": "EVIDENCE AGAINST"
+    }
+  }
+}
