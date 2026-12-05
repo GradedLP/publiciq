@@ -1,0 +1,354 @@
+{
+  "addendum_hash": "sha256:1df672cd60f6c51242cbbfa44ee36f95540481f59176430666064ec6d7865646",
+  "addendum_hash_recipe": {
+    "canonicalization": "RFC-8785 JCS (jcs.canonicalize)",
+    "digest": "sha256",
+    "excluded_fields": [
+      "addendum_hash"
+    ],
+    "independent_recipe": "python -c \"import json,hashlib,jcs;d=json.load(open('<this file>'));d.pop('addendum_hash');print('sha256:'+hashlib.sha256(jcs.canonicalize(d)).hexdigest())\""
+  },
+  "artifact": "prereg_poolwatch_v2_verdict",
+  "chain": "poolwatch-v2",
+  "cites_addenda": [
+    {
+      "addendum_hash": "sha256:0e3fadc9af0b025dfbac2839608486aa4c1d2ed12a60c0cbeae0e56f018521ab",
+      "artifact": "prereg/disclosures/20260925_085541_standing_acceptance_standard_poolwatch_v2_addendum_1.json"
+    },
+    {
+      "addendum_hash": "sha256:d7eec825d2d7bec68ffa8dd488e494a782759fac04e061e35f27e54339ebb770",
+      "artifact": "prereg/disclosures/20260929_094815_standing_acceptance_standard_poolwatch_v2_addendum_2.json"
+    }
+  ],
+  "cites_family_addendum": {
+    "addendum_hash": "sha256:3680f6513dbdd712ea738f49a6cdc762ae2e77087ba196d54ae375c85449a740",
+    "artifact": "prereg/disclosures/20260928_162719_breach_probability_family_addendum_1_confident_calls.json"
+  },
+  "cites_family_addendum_3": {
+    "addendum_hash": "sha256:9c48db78d8e54cc8618b491784b3770675846f1d5541d9d33e58f64cd57a7d7c",
+    "artifact": "prereg/disclosures/20261013_175022_breach_probability_family_addendum_3_skill.json",
+    "effective_from_freeze_day": "2026-10-16"
+  },
+  "cites_standard": "prereg/disclosures/20260924_074559_standing_acceptance_standard_poolwatch_v2_sealed.json",
+  "cites_standard_hash": "sha256:f734678a452d9e8401ddd2b7295219f97e3d6b737546a0e8db2170c72af8e7f2",
+  "issued_utc": "2026-12-05T10:05:01Z",
+  "k": 2,
+  "ledger_hash": "73f0932be91f0744897507bc6c094cd11e68732b62dd3e85837fbb5e5e38ee06",
+  "maturity_ts": 1796342400,
+  "maturity_utc": "2026-12-04T00:00:00Z",
+  "period": [
+    "2026-09-25",
+    "2026-11-19"
+  ],
+  "streams": {
+    "PW_POOLS": {
+      "by_model": {
+        "PW-B1": {
+          "gap": -0.0785,
+          "n": 4632
+        },
+        "PW-B1-own": {
+          "gap": -0.1186,
+          "n": 1272
+        },
+        "PW-P1": {
+          "gap": -0.001,
+          "n": 792
+        }
+      },
+      "by_network": {
+        "arbitrum": {
+          "gap": -0.0918,
+          "n": 1500
+        },
+        "base": {
+          "gap": -0.0392,
+          "n": 1467
+        },
+        "eth": {
+          "gap": -0.0861,
+          "n": 2409
+        },
+        "optimism": {
+          "gap": -0.0945,
+          "n": 495
+        },
+        "polygon_pos": {
+          "gap": -0.0799,
+          "n": 825
+        }
+      },
+      "confident_calls": {
+        "effective_from_freeze_day": "2026-09-29",
+        "groups": {
+          "w05": {
+            "confident_breach": {
+              "ci": [
+                -0.1593,
+                -0.0983
+              ],
+              "expected": 354.156,
+              "gap": -0.124,
+              "n": 356,
+              "outcomes": 310
+            },
+            "confident_safe": {
+              "ci": [
+                0.0,
+                0.0
+              ],
+              "expected": 0.0,
+              "gap": 0.0,
+              "n": 51,
+              "outcomes": 0
+            }
+          },
+          "w15": {
+            "confident_safe": {
+              "ci": [
+                -0.0062,
+                -0.0028
+              ],
+              "expected": 0.677,
+              "gap": -0.0042,
+              "n": 160,
+              "outcomes": 0
+            }
+          },
+          "w35": {
+            "confident_safe": {
+              "ci": [
+                -0.0035,
+                0.0184
+              ],
+              "expected": 2.287,
+              "gap": 0.0052,
+              "n": 711,
+              "outcomes": 6
+            }
+          }
+        },
+        "n_matured_days_since": 52
+      },
+      "deciding_condition": "w05 confident_breach: 310/356 outcomes vs 354.156 expected, gap -0.124, 99% CI [-0.159,-0.098] (confident calls wrong)",
+      "groups": {
+        "w05": {
+          "brier": 0.11475,
+          "brier_skill_vs_climatology": 0.2433,
+          "ci95": [
+            -0.1873,
+            0.049
+          ],
+          "ci99": [
+            -0.2173,
+            0.0576
+          ],
+          "gap": -0.0691,
+          "n": 2232,
+          "n_informative": 1806,
+          "reliability": [
+            {
+              "bin": [
+                0,
+                0.2
+              ],
+              "freq": 0.0,
+              "mean_p": 0.0589,
+              "n": 79
+            },
+            {
+              "bin": [
+                0.2,
+                0.4
+              ],
+              "freq": 0.3276,
+              "mean_p": 0.32,
+              "n": 58
+            },
+            {
+              "bin": [
+                0.4,
+                0.6
+              ],
+              "freq": 0.4697,
+              "mean_p": 0.4606,
+              "n": 66
+            },
+            {
+              "bin": [
+                0.6,
+                0.8
+              ],
+              "freq": 1.0,
+              "mean_p": 0.7244,
+              "n": 15
+            },
+            {
+              "bin": [
+                0.8,
+                1.0
+              ],
+              "freq": 0.8694,
+              "mean_p": 0.9536,
+              "n": 2014
+            }
+          ]
+        },
+        "w15": {
+          "brier": 0.20273,
+          "brier_skill_vs_climatology": 0.0012,
+          "ci95": [
+            -0.3217,
+            0.2118
+          ],
+          "ci99": [
+            -0.3308,
+            0.2924
+          ],
+          "gap": -0.1063,
+          "n": 2232,
+          "n_informative": 2072,
+          "reliability": [
+            {
+              "bin": [
+                0,
+                0.2
+              ],
+              "freq": 0.1691,
+              "mean_p": 0.1105,
+              "n": 692
+            },
+            {
+              "bin": [
+                0.2,
+                0.4
+              ],
+              "freq": 0.4737,
+              "mean_p": 0.3801,
+              "n": 19
+            },
+            {
+              "bin": [
+                0.4,
+                0.6
+              ],
+              "freq": 0.266,
+              "mean_p": 0.4677,
+              "n": 1282
+            },
+            {
+              "bin": [
+                0.6,
+                0.8
+              ],
+              "freq": 0.6783,
+              "mean_p": 0.7017,
+              "n": 230
+            },
+            {
+              "bin": [
+                0.8,
+                1.0
+              ],
+              "freq": 1.0,
+              "mean_p": 0.9303,
+              "n": 9
+            }
+          ]
+        },
+        "w35": {
+          "brier": 0.01678,
+          "brier_skill_vs_climatology": -0.6458,
+          "ci95": [
+            -0.0943,
+            -0.0774
+          ],
+          "ci99": [
+            -0.0959,
+            -0.0753
+          ],
+          "gap": -0.0862,
+          "n": 2232,
+          "n_informative": 1499,
+          "reliability": [
+            {
+              "bin": [
+                0,
+                0.2
+              ],
+              "freq": 0.0039,
+              "mean_p": 0.0474,
+              "n": 2061
+            },
+            {
+              "bin": [
+                0.2,
+                0.4
+              ],
+              "freq": 0.092,
+              "mean_p": 0.2905,
+              "n": 163
+            },
+            {
+              "bin": [
+                0.4,
+                0.6
+              ],
+              "freq": 0.0,
+              "mean_p": 0.4267,
+              "n": 8
+            }
+          ]
+        }
+      },
+      "n_items": 6696,
+      "n_matured_days": 56,
+      "period": [
+        "2026-09-25",
+        "2026-11-19"
+      ],
+      "skill": {
+        "ci95": [
+          -0.3371,
+          0.1236
+        ],
+        "ci99": [
+          -0.4792,
+          0.1288
+        ],
+        "deciding_condition": "35 matured days since 2026-10-16 < 84",
+        "effective_from_freeze_day": "2026-10-16",
+        "n_items": 4305,
+        "n_matured_days_since": 35,
+        "result": "SKILL UNTESTED",
+        "skill": 0.1022,
+        "strata": {
+          "w05": {
+            "brier": 0.0673,
+            "brier_climatology": 0.10122,
+            "n": 1435,
+            "outcome_rate": 0.8857,
+            "skill": 0.3351
+          },
+          "w15": {
+            "brier": 0.22772,
+            "brier_climatology": 0.23605,
+            "n": 1435,
+            "outcome_rate": 0.3819,
+            "skill": 0.0353
+          },
+          "w35": {
+            "brier": 0.01766,
+            "brier_climatology": 0.01103,
+            "n": 1435,
+            "outcome_rate": 0.0111,
+            "skill": -0.6016
+          }
+        }
+      },
+      "standard_id": "standing_acceptance_standard_poolwatch_v2",
+      "stream": "PW_POOLS",
+      "verdict": "EVIDENCE AGAINST"
+    }
+  }
+}
