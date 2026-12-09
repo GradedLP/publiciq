@@ -1,0 +1,121 @@
+{
+ "addendum_hash": "sha256:fd70d5d727d7e9d8127e68f650c44a35fcf05cf074548ed397b92afa7e58bf81",
+ "addendum_hash_recipe": {
+  "canonicalization": "RFC-8785 JCS (jcs.canonicalize)",
+  "digest": "sha256",
+  "excluded_fields": [
+   "addendum_hash"
+  ],
+  "independent_recipe": "python -c \"import json,hashlib,jcs;d=json.load(open('<this file>'));d.pop('addendum_hash');print('sha256:'+hashlib.sha256(jcs.canonicalize(d)).hexdigest())\""
+ },
+ "affected_verdicts": {
+  "prereg/market-weather/20261201_011001_market-weather_verdict_w2.json": {
+   "as_published": "MARKET: EVIDENCE AGAINST, +/-35% gap -0.135, 99% CI [-0.175, -0.111]. POOLS: EVIDENCE AGAINST, +/-35% gap -0.141, 99% CI [-0.203, -0.104].",
+   "effect": "None on the result.",
+   "file_sha256": "sha256:9f06920e67cf430d053cc6f31607f68792c99648086cb27ca8cc01e24136a3e8",
+   "with_the_11_rows_as_published": "MARKET: EVIDENCE AGAINST, +/-35% gap -0.134, 99% CI [-0.175, -0.109] (1,819 rows instead of 1,830). POOLS: unchanged (no TNSR row)."
+  },
+  "prereg/market-weather/20261204_011001_market-weather_grid_verdict_w2.json": {
+   "as_published": "EVIDENCE AGAINST, deciding bin p[0.4,0.6]: gap -0.101, 99% CI [-0.179, -0.012] (91,189 graded ranges).",
+   "effect": "The result changes. GRID verdict 2's EVIDENCE AGAINST rested on rows the public record shows as INCOMPLETE. The direction of every bin is unchanged: ranges broke less often than forecast.",
+   "file_sha256": "sha256:ec3a872d13bd2530e6b663fb62ac4919323d4cc7d4bf5cc93c6297e55c1b3fba",
+   "with_the_11_rows_as_published": "UNTESTED: 55 matured grid days < 84, and no bin meets the EVIDENCE AGAINST test. Bin p[0.4,0.6]: gap -0.0994, 99% CI [-0.179, -0.007], short of the 0.10 bar (90,650 graded ranges)."
+  }
+ },
+ "artifact": "prereg_disclosure",
+ "fix": {
+  "code_fingerprints": {
+   "artifact": "prereg/disclosures/20261209_220131_code_fingerprints.json",
+   "sha256": "sha256:7aeed8ce74dde9e048ed91dfc14945a337fcb5d759976d3037c9c8d01c63672a"
+  },
+  "text": "From the 2026-12-10 00:40Z resolve on, a row sealed INCOMPLETE stays INCOMPLETE (table mw_sealed_incomplete). Before each resolve, every row the public outcome files show as INCOMPLETE is recorded there, so the ledger can never again disagree with the write-once published record. No model, rule, threshold or published row changes."
+ },
+ "how_found": "On 2026-12-09 a routine test failed. The test checks that the Check my range page, which reads only the public outcome files, reproduces the sealed GRID verdict. The page counted 539 fewer graded ranges, all from these 11 TNSR coin-days.",
+ "how_reproduced": "Both verdicts were re-run with the installed Market Weather evaluator (mw_publish.verdict and mw_publish.grid_verdict) on the exact ledgers they cite, as of their original issue times. Run unchanged, both reproduce the published verdicts exactly. Run again with these 11 rows set to INCOMPLETE (outcome fields removed, as published), they give the results above.",
+ "issued_utc": "2026-12-09T22:02:09Z",
+ "rows": [
+  {
+   "anchor_day": "2026-10-27",
+   "coin": "TNSR",
+   "published_in": "prereg/market-weather/outcomes/20261119_004453_market-weather_outcomes.json",
+   "published_status": "INCOMPLETE",
+   "record_id": "ba0cfec9b16f1688d0c172d488616e9558c750cc9468528a1f0598568052042b"
+  },
+  {
+   "anchor_day": "2026-10-28",
+   "coin": "TNSR",
+   "published_in": "prereg/market-weather/outcomes/20261120_004445_market-weather_outcomes.json",
+   "published_status": "INCOMPLETE",
+   "record_id": "5be51314656ea776c1de302be4ecec775a3361698b8c482eaf1d4b69f860cc7f"
+  },
+  {
+   "anchor_day": "2026-10-29",
+   "coin": "TNSR",
+   "published_in": "prereg/market-weather/outcomes/20261121_004456_market-weather_outcomes.json",
+   "published_status": "INCOMPLETE",
+   "record_id": "2eabbf1e0d4df462ac58716b50e1d708bd90a3bf3ca206b1cf8d3a83c761ca9a"
+  },
+  {
+   "anchor_day": "2026-10-30",
+   "coin": "TNSR",
+   "published_in": "prereg/market-weather/outcomes/20261122_004502_market-weather_outcomes.json",
+   "published_status": "INCOMPLETE",
+   "record_id": "957c14469a9f86276d0e1738c9194021277840a11ef88749b63ba30a2471a77f"
+  },
+  {
+   "anchor_day": "2026-10-31",
+   "coin": "TNSR",
+   "published_in": "prereg/market-weather/outcomes/20261123_004453_market-weather_outcomes.json",
+   "published_status": "INCOMPLETE",
+   "record_id": "7be9eb1a8b81420e582b6140579328b20c330a16ba007c288efa2630f98da593"
+  },
+  {
+   "anchor_day": "2026-11-01",
+   "coin": "TNSR",
+   "published_in": "prereg/market-weather/outcomes/20261124_004500_market-weather_outcomes.json",
+   "published_status": "INCOMPLETE",
+   "record_id": "0c8e78465def199342fb2f3018deb992e7ec0d108d0ce46a266065207548ecae"
+  },
+  {
+   "anchor_day": "2026-11-02",
+   "coin": "TNSR",
+   "published_in": "prereg/market-weather/outcomes/20261125_004518_market-weather_outcomes.json",
+   "published_status": "INCOMPLETE",
+   "record_id": "6627dae3188b349efde9c4660209578c8d939db4f3c8bfc3c3106da22b330d24"
+  },
+  {
+   "anchor_day": "2026-11-03",
+   "coin": "TNSR",
+   "published_in": "prereg/market-weather/outcomes/20261126_004515_market-weather_outcomes.json",
+   "published_status": "INCOMPLETE",
+   "record_id": "af35e19ae43feac8fbb3468093603976182286979e15df9af0676fd11efe1be3"
+  },
+  {
+   "anchor_day": "2026-11-04",
+   "coin": "TNSR",
+   "published_in": "prereg/market-weather/outcomes/20261127_004524_market-weather_outcomes.json",
+   "published_status": "INCOMPLETE",
+   "record_id": "b5b5586982430a27fe906da57b8ebddd37f278f0af7f7caf373a38f54e9cd3c8"
+  },
+  {
+   "anchor_day": "2026-11-05",
+   "coin": "TNSR",
+   "published_in": "prereg/market-weather/outcomes/20261128_004526_market-weather_outcomes.json",
+   "published_status": "INCOMPLETE",
+   "record_id": "462da6e0e7af5a22d1c634cf6c48cbaffc62c9ffd29bb63b576727a3b67bb556"
+  },
+  {
+   "anchor_day": "2026-11-06",
+   "coin": "TNSR",
+   "published_in": "prereg/market-weather/outcomes/20261129_004550_market-weather_outcomes.json",
+   "published_status": "INCOMPLETE",
+   "record_id": "0b6aee7ffe9e3e032c3f2d48d48fb95fce0711615a80106c3cd7445bf1be4a67"
+  }
+ ],
+ "scope": "market-weather",
+ "scope_checked": "On 2026-12-09 the newest ledger of every other board (avax-v2, base-v2, base-v4, bsc-v2, fee-coverage, hyperevm-v2, monad-v2, op-v2, poolwatch-v2, sui-v2, xrpl-v2) was compared row by row with its published outcome files. No status differed. In Market Weather, only these 11 rows differed.",
+ "stamp": "20261209_220209_mw_disclosure_tnsr_regrade",
+ "title": "Market Weather disclosure: 11 TNSR rows published as INCOMPLETE were counted as RESOLVED in Market Weather verdict 2 and GRID verdict 2. GRID verdict 2 would have read UNTESTED without them.",
+ "what_happened": "Coinbase, TNSR's fixed venue, delisted TNSR on 2026-11-09. The TNSR MARKET rows for anchor days 2026-10-27 to 2026-11-06 could not be completed from Coinbase candles. After the 7-day grace the resolver sealed them INCOMPLETE, and they were published that way in write-once outcome files (2026-11-19 to 2026-11-29). TNSR candles later became available again. The resolver recomputed every row from the candle store each day and did not keep a sealed INCOMPLETE as final, so from the 2026-11-30 ledger on it counted those 11 rows as RESOLVED. Market Weather verdict 2 (2026-12-01) and GRID verdict 2 (2026-12-04) were computed on those ledgers. Both therefore count 11 rows that the public record shows as INCOMPLETE. An independent check of either verdict against the public outcome files would not reproduce it exactly.",
+ "what_stands": "Sealed verdicts are never revised or deleted. Both verdicts stay published exactly as issued, and this disclosure is published beside them, so every reader and every independent check sees both. GradedLP reads GRID verdict 2's EVIDENCE AGAINST as NOT ESTABLISHED, because under the public record it would have read UNTESTED. Market Weather verdict 2 stands as issued in substance. Every later verdict counts these 11 rows as INCOMPLETE, as published."
+}
