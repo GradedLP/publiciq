@@ -1,0 +1,308 @@
+{
+  "addendum_hash": "sha256:3b05f3cde18f5eaf0d80df8d8e08b2fdfc93a9a8073bb62054055b0b08a944e5",
+  "addendum_hash_recipe": {
+    "canonicalization": "RFC-8785 JCS (jcs.canonicalize)",
+    "digest": "sha256",
+    "excluded_fields": [
+      "addendum_hash"
+    ],
+    "independent_recipe": "python -c \"import json,hashlib,jcs;d=json.load(open('<this file>'));d.pop('addendum_hash');print('sha256:'+hashlib.sha256(jcs.canonicalize(d)).hexdigest())\"",
+    "note": "Recompute from this committed file alone; depends on every field except addendum_hash.",
+    "tooling": "prereg_common/prereg_hash.py"
+  },
+  "against_triggers": {},
+  "artifact": "prereg_tier_forecast_verdict",
+  "chain": "sol-v2",
+  "cites_standard": "prereg/disclosures/20260921_115606_standing_acceptance_standard_bbm_v1_1_sealed.json",
+  "cites_standard_hash": "sha256:641e0b978933eebf484f9ce18af8f49bb1538f5eb78adcb70f9f4099de502921",
+  "cohort_freeze_date": "20261203",
+  "cohort_freeze_ts": 1796311725,
+  "cohort_model_versions": [
+    "bbm-v2.2.0"
+  ],
+  "deciding_condition": "zero breaches in AVOID+OK - calm window, tiers could not be shown wrong (AVOID-all-safe is a regime, not an error)",
+  "gates": {
+    "completeness_floor": 0.8,
+    "expected_n": 23,
+    "n_judged": 23
+  },
+  "issued_utc": "2026-12-17T19:40:01Z",
+  "ledger_hash": "65376f5bf5d40e06a0e25bc83b88da3538208282acf3a91ba5b39323d9f0088f",
+  "maturity_ts": 1797521325,
+  "maturity_utc": "2026-12-17T15:28:45Z",
+  "per_pool": [
+    {
+      "bbm": -0.36816490721498485,
+      "breached": true,
+      "pool_id": "3ndjN1nJVUKGrJBc1hhVpER6kWTZKHdyDrPyCJyX3CXK",
+      "pool_label": "KMNO/USDC",
+      "realized_net": -0.056873719546817136,
+      "record_id": "0baf51550264a19827f4abc04278e0f1eb639c74ece3a0a948f81841d08d857a",
+      "severity": "TRAP",
+      "tier": "OUT_OF_RANGE",
+      "tier_correct": false
+    },
+    {
+      "bbm": 0.10978816853908686,
+      "breached": false,
+      "pool_id": "4Ui9QdDNuUaAGqCPcDSp191QrixLzQiLxJ1Gnqvz3szP",
+      "pool_label": "JUP/USDC",
+      "realized_net": 0.009571226142564691,
+      "record_id": "837ad884897ab7b6bc4b39578e9db60d56bbab82a43fbe29841852d20be9b009",
+      "severity": "OK",
+      "tier": "AVOID",
+      "tier_correct": false
+    },
+    {
+      "bbm": 1.8976874895095142,
+      "breached": false,
+      "pool_id": "4fuUiYxTQ6QCrdSq9ouBYcTM7bqSwYTSyLueGZLTy4T4",
+      "pool_label": "USDT/USDC",
+      "realized_net": 5.5184937492762734e-05,
+      "record_id": "340e3c203be2e48e35ea4f5c9a386ed7da4b0c2fee75e21f3fbd9a3875da5f02",
+      "severity": "OK",
+      "tier": "WATCH",
+      "tier_correct": null
+    },
+    {
+      "bbm": 0.12852834170780772,
+      "breached": false,
+      "pool_id": "55BrDTCLWayM16GwrMEQU57o4PTm6ceF9wavSdNZcEiy",
+      "pool_label": "WBTC/USDC",
+      "realized_net": -0.008578925962859184,
+      "record_id": "755b056d298161992fb074b7970b49cb55422f29b5f10508a8abc0dbd46bb652",
+      "severity": "OK",
+      "tier": "AVOID",
+      "tier_correct": false
+    },
+    {
+      "bbm": 1.6920384405979705,
+      "breached": false,
+      "pool_id": "5Z66YYYaTmmx1R4mATAGLSc8aV4Vfy5tNdJQzk1GP9RF",
+      "pool_label": "ORCA/USDC",
+      "realized_net": -0.017723602019445856,
+      "record_id": "52fd345f605d20a2b12e078eb9075925f3eb280b77737e81a678811326130967",
+      "severity": "OK",
+      "tier": "WATCH",
+      "tier_correct": null
+    },
+    {
+      "bbm": 0.12621236277897765,
+      "breached": false,
+      "pool_id": "5hWJUNTtEtKmKgDXpthJXXRRmJrz5vJ7uJzrUNVdrwLg",
+      "pool_label": "JitoSOL/USDC",
+      "realized_net": -0.011785327380019165,
+      "record_id": "32ab8b0f1a04eda692b7451a62f35a9e46aab19e76527787a8331bafa124cf92",
+      "severity": "OK",
+      "tier": "AVOID",
+      "tier_correct": false
+    },
+    {
+      "bbm": 3.5916839166453496,
+      "breached": false,
+      "pool_id": "6pLFuygN2yLg6fAJ4JRtdDfKaugcY51ZYK5PTjFZMa5s",
+      "pool_label": "PENGU/USDC",
+      "realized_net": -0.0044759650706063265,
+      "record_id": "4b40e9e800a22d81ec68be1fabf4dc295410d801b64dbd48a8b975298a5d299d",
+      "severity": "OK",
+      "tier": "OK",
+      "tier_correct": true
+    },
+    {
+      "bbm": 0.5146949040843858,
+      "breached": false,
+      "pool_id": "82vnbMa6vxm1a9TWy54s1dYRCYeGYZUPQnn7iVLBvmtx",
+      "pool_label": "POPCAT/USDC",
+      "realized_net": -0.004349508113062827,
+      "record_id": "68850442aa2febb991e45a32f6ef46fb8e3d06ba794574ac522e1dd6101af956",
+      "severity": "OK",
+      "tier": "AVOID",
+      "tier_correct": false
+    },
+    {
+      "bbm": 1.171264805213349,
+      "breached": false,
+      "pool_id": "8QaXeHBrShJTdtN1rWCccBxpSVvKksQ2PCu5nufb2zbk",
+      "pool_label": "BONK/USDC",
+      "realized_net": 0.00831688663691037,
+      "record_id": "8be074278f21789eca075d28fde19a4b16e70752188f735d820e5439bb57b413",
+      "severity": "OK",
+      "tier": "WATCH",
+      "tier_correct": null
+    },
+    {
+      "bbm": 2.5648194118677132,
+      "breached": false,
+      "pool_id": "91E61RiGhH9b9Ns8wrb4E3oBNdtkQx2k4xb33pSqt5am",
+      "pool_label": "W/USDC",
+      "realized_net": -0.018113676384756996,
+      "record_id": "288422a418c946fb51b56b1432b6d11d76ff91d157f438b29ee926db27df6a36",
+      "severity": "OK",
+      "tier": "OK",
+      "tier_correct": true
+    },
+    {
+      "bbm": 2.6087698788482476,
+      "breached": false,
+      "pool_id": "A2J7vmG9xAdWUzYscN7oQssxZBFihwD3UonkWB8Kod1A",
+      "pool_label": "RAY/USDC",
+      "realized_net": 0.005315082808218028,
+      "record_id": "b676fbcfec80ce079615be15a3a4268956c538ee7226d47458c409e13cab56f1",
+      "severity": "OK",
+      "tier": "OK",
+      "tier_correct": true
+    },
+    {
+      "bbm": 0.09225218112333979,
+      "breached": false,
+      "pool_id": "AU971DrPyhhrpRnmEBp5pDTWL2ny7nofb5vYBjDJkR2E",
+      "pool_label": "WETH/USDC",
+      "realized_net": -0.0029788373787342374,
+      "record_id": "2f3c4f75dc4708f8f1fee273c2d70e54aabdfc0eef0bf6a722075e732a872e54",
+      "severity": "OK",
+      "tier": "AVOID",
+      "tier_correct": false
+    },
+    {
+      "bbm": 0.1334789272461785,
+      "breached": false,
+      "pool_id": "AqJ5JYNb7ApkJwvbuXxPnTtKeuizjvC1s2fkp382y9LC",
+      "pool_label": "mSOL/USDC",
+      "realized_net": -0.014702402375851843,
+      "record_id": "09461554e249f8770b3b5e0bfca1b1f3a4c681ddfc0e6972d07ce9d350615f14",
+      "severity": "OK",
+      "tier": "AVOID",
+      "tier_correct": false
+    },
+    {
+      "bbm": 0.07733090908891016,
+      "breached": false,
+      "pool_id": "AwBhvNXf5X5hNbC1jAqrJ7Stx5xLuG97xDjJ9PNy1h65",
+      "pool_label": "JTO/USDC",
+      "realized_net": -0.012512124211999763,
+      "record_id": "668a4fe32cd22926db402ca456d9bdeb9faa0e8b9377d3d9e4fc2d4b7523fc6b",
+      "severity": "OK",
+      "tier": "AVOID",
+      "tier_correct": false
+    },
+    {
+      "bbm": 1.7449631662409981,
+      "breached": false,
+      "pool_id": "AxqAWNZqozhTn2pkDPgpf5kc5DeBuhLKKNWnt3dLrxdi",
+      "pool_label": "USDS/USDC",
+      "realized_net": 0.00029967639646839503,
+      "record_id": "520afcdd0e5b025ee89d9f42201c7a6a8f41a4ccfc3547c4ad0bae48b652a64f",
+      "severity": "OK",
+      "tier": "WATCH",
+      "tier_correct": null
+    },
+    {
+      "bbm": 2.5615509861641055,
+      "breached": false,
+      "pool_id": "CN8M75cH57DuZNzW5wSUpTXtMrSfXBFScJoQxVCgAXes",
+      "pool_label": "WIF/USDC",
+      "realized_net": 0.0051641688563669776,
+      "record_id": "7da57c2ebe22a9f1d604da45da1493ea6ef01ba4b8ddbf792f48188e913958bc",
+      "severity": "OK",
+      "tier": "OK",
+      "tier_correct": true
+    },
+    {
+      "bbm": 13.240172969913363,
+      "breached": false,
+      "pool_id": "Cr78qJXZwLFfYTTsLzqeRuRDDRGvQCKXZ3M1G42rr2nV",
+      "pool_label": "DRIFT/USDC",
+      "realized_net": -0.02628192487491228,
+      "record_id": "3495a3aec703f162ac7e0768ff19601db42422b88bf56f65d129a6eecfbdd2f1",
+      "severity": "GRAZE",
+      "tier": "OK",
+      "tier_correct": true
+    },
+    {
+      "bbm": 0.15466543414892694,
+      "breached": false,
+      "pool_id": "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE",
+      "pool_label": "SOL/USDC",
+      "realized_net": -0.014045337618594512,
+      "record_id": "b1f89ffc319359f9c0e37fe1d0876e23e8e7d924acf48fff77fc67141c691577",
+      "severity": "OK",
+      "tier": "AVOID",
+      "tier_correct": false
+    },
+    {
+      "bbm": 6.568959599101608,
+      "breached": false,
+      "pool_id": "FoXLQ28dLdQanraVjXFeunGfwyWFjeF8fJZvLFHqmWi1",
+      "pool_label": "TNSR/USDC",
+      "realized_net": 0.07928236433848615,
+      "record_id": "b89e36883d5da0702745f4f44df4aed450d0970ecc7a3756d5772b2806fb7877",
+      "severity": "OK",
+      "tier": "OK",
+      "tier_correct": true
+    },
+    {
+      "bbm": 7.739502295872439,
+      "breached": false,
+      "pool_id": "Fra9rBL1F5eAgtoqjXsBzZocD1UKbxXoERKVs6e23ixn",
+      "pool_label": "PYTH/USDC",
+      "realized_net": 0.007054036401975055,
+      "record_id": "ae12d06c7913f3f0ae89320fb5d6831005b18e67982bbb376bcafca25e8902eb",
+      "severity": "OK",
+      "tier": "OK",
+      "tier_correct": true
+    },
+    {
+      "bbm": 2.478159791911007,
+      "breached": false,
+      "pool_id": "HAWNPF6UZ8YgWisd2gsECNSchdn3hQTEujsZtGxKM1MW",
+      "pool_label": "RENDER/USDC",
+      "realized_net": -2.461427649697208e-05,
+      "record_id": "c70c7f308cec7020a2ab7b7e131c6181c30676102b599655becc34698bf29b39",
+      "severity": "OK",
+      "tier": "OK",
+      "tier_correct": true
+    },
+    {
+      "bbm": 3.652576642351635,
+      "breached": false,
+      "pool_id": "HGw4exa5vdxhJHNVyyxhCc6ZwycwHQEVzpRXMDPDAmVP",
+      "pool_label": "bSOL/USDC",
+      "realized_net": 0.0033140593048350264,
+      "record_id": "1f55cf481ba1efffbe9b420fb6d4faf0da10a429a8e0c05d8047636d7136398e",
+      "severity": "OK",
+      "tier": "OK",
+      "tier_correct": true
+    },
+    {
+      "bbm": -0.0708522585458258,
+      "breached": false,
+      "pool_id": "HxA6SKW5qA4o12fjVgTpXdq2YnZ5Zv1s7SB4FFomsyLM",
+      "pool_label": "cbBTC/USDC",
+      "realized_net": 0.00023558069717054833,
+      "record_id": "fbae6015352797e14a82b7debba59e9726353deab9277d1aab2a4b14c1ff6cd1",
+      "severity": "OK",
+      "tier": "AVOID",
+      "tier_correct": false
+    }
+  ],
+  "scope": "sol-v2",
+  "stamp": "20261217_194001_sol-v2_verdict_20261203",
+  "stats": {
+    "avoid_breach": 0,
+    "avoid_rate": 0.0,
+    "mwu_effect": 0.654,
+    "mwu_p_avoid_worse": 0.14866,
+    "mwu_p_inverted": 0.87096,
+    "n_avoid": 9,
+    "n_ok": 9,
+    "n_oor": 1,
+    "n_watch": 4,
+    "ok_breach": 0,
+    "ok_rate": 0.0,
+    "one_over_hhi_assets": 14.727,
+    "oor_breach": 1,
+    "oor_p_not_idle": 0.1,
+    "oor_rate": 1.0
+  },
+  "verdict": "UNTESTED"
+}
