@@ -1,0 +1,247 @@
+{
+  "addendum_hash": "sha256:5e0dcf3d20315cade7e423b3b05abc236f3388dd48bd92f95e3ef653cf57b51d",
+  "addendum_hash_recipe": {
+    "canonicalization": "RFC-8785 JCS (jcs.canonicalize)",
+    "digest": "sha256",
+    "excluded_fields": [
+      "addendum_hash"
+    ],
+    "independent_recipe": "python -c \"import json,hashlib,jcs;d=json.load(open('<this file>'));d.pop('addendum_hash');print('sha256:'+hashlib.sha256(jcs.canonicalize(d)).hexdigest())\""
+  },
+  "artifact": "prereg_op_v2_verdict",
+  "chain": "op-v2",
+  "cites_family_addendum": {
+    "addendum_hash": "sha256:3680f6513dbdd712ea738f49a6cdc762ae2e77087ba196d54ae375c85449a740",
+    "artifact": "prereg/disclosures/20260928_162719_breach_probability_family_addendum_1_confident_calls.json"
+  },
+  "cites_family_addendum_2": {
+    "addendum_hash": "sha256:4862b8edae3ab7b6023d51fca8e814ccd7077f3d09a257a040c4479ff6942fe5",
+    "artifact": "prereg/disclosures/20261002_172236_breach_probability_family_addendum_2_drained_pools.json",
+    "effective_from_freeze_day": "2026-10-04"
+  },
+  "cites_family_addendum_3": {
+    "addendum_hash": "sha256:9c48db78d8e54cc8618b491784b3770675846f1d5541d9d33e58f64cd57a7d7c",
+    "artifact": "prereg/disclosures/20261013_175022_breach_probability_family_addendum_3_skill.json",
+    "effective_from_freeze_day": "2026-10-16"
+  },
+  "cites_standard": "prereg/disclosures/20260922_133230_standing_acceptance_standard_op_v2_sealed.json",
+  "cites_standard_hash": "sha256:83377977f089c5da18bec663b14bf773de6d030a7035cfd521650cdd151d37a6",
+  "issued_utc": "2026-12-30T01:20:01Z",
+  "k": 3,
+  "ledger_hash": "e33e96a559696b4800ffb26cae8b3502c84c468cb0658234c4dda137915080da",
+  "maturity_ts": 1798502400,
+  "maturity_utc": "2026-12-29T00:00:00Z",
+  "period": [
+    "2026-09-22",
+    "2026-12-14"
+  ],
+  "streams": {
+    "OP_POOLS": {
+      "by_pair_class": {
+        "CROSS": {
+          "gap": 0.0037,
+          "n": 1156
+        },
+        "USD": {
+          "gap": -0.0322,
+          "n": 3716
+        }
+      },
+      "confident_calls": {
+        "effective_from_freeze_day": "2026-09-29",
+        "groups": {
+          "w05": {
+            "confident_breach": {
+              "ci": [
+                0.0049,
+                0.0052
+              ],
+              "expected": 808.882,
+              "gap": 0.0051,
+              "n": 813,
+              "outcomes": 813
+            }
+          },
+          "w35": {
+            "confident_safe": {
+              "ci": [
+                -0.0184,
+                0.0342
+              ],
+              "expected": 2.299,
+              "gap": -0.0024,
+              "n": 127,
+              "outcomes": 2
+            }
+          }
+        },
+        "n_matured_days_since": 77
+      },
+      "deciding_condition": "a width's 95% CI is not inside the tolerance",
+      "groups": {
+        "w05": {
+          "brier": 0.01469,
+          "brier_skill_vs_climatology": 0.0235,
+          "ci95": [
+            -0.0247,
+            0.0326
+          ],
+          "ci99": [
+            -0.0341,
+            0.0328
+          ],
+          "gap": 0.0004,
+          "n": 1702,
+          "n_informative": 812,
+          "reliability": [
+            {
+              "bin": [
+                0.8,
+                1.0
+              ],
+              "freq": 0.9847,
+              "mean_p": 0.9819,
+              "n": 1702
+            }
+          ]
+        },
+        "w15": {
+          "brier": 0.2174,
+          "brier_skill_vs_climatology": 0.1302,
+          "ci95": [
+            -0.0792,
+            0.1205
+          ],
+          "ci99": [
+            -0.1044,
+            0.1512
+          ],
+          "gap": -0.0287,
+          "n": 1606,
+          "n_informative": 1606,
+          "reliability": [
+            {
+              "bin": [
+                0.2,
+                0.4
+              ],
+              "freq": 0.388,
+              "mean_p": 0.3653,
+              "n": 366
+            },
+            {
+              "bin": [
+                0.4,
+                0.6
+              ],
+              "freq": 0.3689,
+              "mean_p": 0.4376,
+              "n": 694
+            },
+            {
+              "bin": [
+                0.6,
+                0.8
+              ],
+              "freq": 0.7316,
+              "mean_p": 0.7606,
+              "n": 462
+            },
+            {
+              "bin": [
+                0.8,
+                1.0
+              ],
+              "freq": 0.9405,
+              "mean_p": 0.8608,
+              "n": 84
+            }
+          ]
+        },
+        "w35": {
+          "brier": 0.04217,
+          "brier_skill_vs_climatology": 0.0269,
+          "ci95": [
+            -0.0773,
+            -0.0176
+          ],
+          "ci99": [
+            -0.0868,
+            -0.0079
+          ],
+          "gap": -0.0522,
+          "n": 1564,
+          "n_informative": 1409,
+          "reliability": [
+            {
+              "bin": [
+                0,
+                0.2
+              ],
+              "freq": 0.033,
+              "mean_p": 0.0863,
+              "n": 1487
+            },
+            {
+              "bin": [
+                0.2,
+                0.4
+              ],
+              "freq": 0.2857,
+              "mean_p": 0.2192,
+              "n": 77
+            }
+          ]
+        }
+      },
+      "n_items": 4872,
+      "n_matured_days": 84,
+      "period": [
+        "2026-09-22",
+        "2026-12-14"
+      ],
+      "skill": {
+        "ci95": [
+          -0.0014,
+          0.1028
+        ],
+        "ci99": [
+          -0.0487,
+          0.1096
+        ],
+        "deciding_condition": "60 matured days since 2026-10-16 < 84",
+        "effective_from_freeze_day": "2026-10-16",
+        "n_items": 3421,
+        "n_matured_days_since": 60,
+        "result": "SKILL UNTESTED",
+        "skill": 0.0838,
+        "strata": {
+          "w05": {
+            "brier": 0.00362,
+            "brier_climatology": 0.00332,
+            "n": 1201,
+            "outcome_rate": 0.9967,
+            "skill": -0.09
+          },
+          "w15": {
+            "brier": 0.22586,
+            "brier_climatology": 0.24938,
+            "n": 1124,
+            "outcome_rate": 0.5249,
+            "skill": 0.0943
+          },
+          "w35": {
+            "brier": 0.03738,
+            "brier_climatology": 0.03853,
+            "n": 1096,
+            "outcome_rate": 0.0401,
+            "skill": 0.0301
+          }
+        }
+      },
+      "standard_id": "standing_acceptance_standard_op_v2",
+      "stream": "OP_POOLS",
+      "verdict": "UNTESTED"
+    }
+  }
+}
