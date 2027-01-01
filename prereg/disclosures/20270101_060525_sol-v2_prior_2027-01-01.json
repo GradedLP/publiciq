@@ -1,0 +1,243 @@
+{
+  "artifact": "prereg_disclosure",
+  "chain": "sol-v2",
+  "scope": "sol-v2",
+  "title": "SOL v2 prior table as of 2027-01-01 (scheduled refresh)",
+  "outcomes_known_at_issue": false,
+  "disclosure": {
+    "schedule": {
+      "artifact": "prereg/disclosures/20260930_160405_sol-v2_prior_schedule.json",
+      "addendum_hash": "sha256:064e375fb4e24c8f50c075bd0785f49fd67400a5d1be74881740bdb2b3b76939"
+    },
+    "prior_tables": [
+      {
+        "table_hash": "a9da4be463232d3759aead6e7c4890ac8635528e0de7845456a2859b93654527",
+        "as_of_utc": "2027-01-01",
+        "closed_through_utc": "2026-12-31",
+        "in_force_from": "the first SOL v2 freeze after this notice's issued_utc",
+        "table": {
+          "meta": {
+            "as_of_utc": "2027-01-01",
+            "carried_from_previous": [],
+            "closed_through_utc": "2026-12-31",
+            "days_per_asset": {
+              "SOL": 720,
+              "ETH": 720,
+              "BTC": 720,
+              "mSOL": 720,
+              "JitoSOL": 554,
+              "KMNO": 720,
+              "JUP": 720,
+              "WIF": 720,
+              "PENGU": 703,
+              "ORCA": 720,
+              "W": 720,
+              "BONK": 720,
+              "TNSR": 720,
+              "POPCAT": 720,
+              "RAY": 720,
+              "RENDER": 720,
+              "DRIFT": 720,
+              "PYTH": 720,
+              "JTO": 720
+            },
+            "definition": "14d rolling max price excursion max(maxhigh/close0-1, 1-minlow/close0), p90 over daily starts",
+            "interval": "1440",
+            "previous_table_hash": "af4099a9fcc958b271496c9bf68631cecf570c62f2fef27f81717637b4212218",
+            "quantile": 0.9,
+            "score_version": "BBM1",
+            "source": "kraken_ohlc_daily",
+            "stable_floor": 0.01,
+            "tick_base": 1.0001,
+            "window_days": 720
+          },
+          "asset_prior": {
+            "STABLE": 0.01,
+            "SOL": 0.29012600702334224,
+            "ETH": 0.2877427089857769,
+            "BTC": 0.1895990174992237,
+            "mSOL": 0.35475395867357806,
+            "JitoSOL": 0.30845360824742274,
+            "KMNO": 0.48669201520912564,
+            "JUP": 0.39894572206453094,
+            "WIF": 0.5070106561974201,
+            "PENGU": 0.6795138888888888,
+            "ORCA": 0.7095980311730927,
+            "W": 0.45071982281284595,
+            "BONK": 0.5887249337873628,
+            "TNSR": 0.5152229424474564,
+            "POPCAT": 0.5465682862313797,
+            "RAY": 0.504930966469428,
+            "RENDER": 0.3983914209115281,
+            "DRIFT": 0.5737704918032784,
+            "PYTH": 0.42113777298463195,
+            "JTO": 0.48471684328774445
+          },
+          "pool_asset": {
+            "BONK/USDC": "BONK",
+            "DRIFT/USDC": "DRIFT",
+            "JTO/USDC": "JTO",
+            "JUP/USDC": "JUP",
+            "JitoSOL/USDC": "JitoSOL",
+            "KMNO/USDC": "KMNO",
+            "ORCA/USDC": "ORCA",
+            "PENGU/USDC": "PENGU",
+            "POPCAT/USDC": "POPCAT",
+            "PYTH/USDC": "PYTH",
+            "RAY/USDC": "RAY",
+            "RENDER/USDC": "RENDER",
+            "SOL/USDC": "SOL",
+            "TNSR/USDC": "TNSR",
+            "USDS/USDC": "STABLE",
+            "USDT/USDC": "STABLE",
+            "W/USDC": "W",
+            "WBTC/USDC": "BTC",
+            "WETH/USDC": "ETH",
+            "WIF/USDC": "WIF",
+            "bSOL/USDC": "SOL",
+            "cbBTC/USDC": "BTC",
+            "mSOL/USDC": "mSOL"
+          },
+          "asset_class": {
+            "BONK": "meme",
+            "BTC": "major",
+            "DRIFT": "largealt",
+            "ETH": "major",
+            "JTO": "largealt",
+            "JUP": "largealt",
+            "JitoSOL": "lst",
+            "KMNO": "largealt",
+            "ORCA": "largealt",
+            "PENGU": "meme",
+            "POPCAT": "meme",
+            "PYTH": "largealt",
+            "RAY": "largealt",
+            "RENDER": "largealt",
+            "SOL": "major",
+            "STABLE": "stable",
+            "TNSR": "largealt",
+            "W": "largealt",
+            "WIF": "meme",
+            "mSOL": "lst"
+          },
+          "table_hash": "a9da4be463232d3759aead6e7c4890ac8635528e0de7845456a2859b93654527"
+        }
+      }
+    ],
+    "previous_table_hash": "af4099a9fcc958b271496c9bf68631cecf570c62f2fef27f81717637b4212218",
+    "change_vs_previous": {
+      "BONK": {
+        "previous": 0.5462484811664643,
+        "new": 0.5887249337873628,
+        "change_pct": 7.78
+      },
+      "BTC": {
+        "previous": 0.1818096234309623,
+        "new": 0.1895990174992237,
+        "change_pct": 4.28
+      },
+      "DRIFT": {
+        "previous": 0.5737704918032784,
+        "new": 0.5737704918032784,
+        "change_pct": 0.0
+      },
+      "ETH": {
+        "previous": 0.2877427089857769,
+        "new": 0.2877427089857769,
+        "change_pct": 0.0
+      },
+      "JTO": {
+        "previous": 0.48471684328774445,
+        "new": 0.48471684328774445,
+        "change_pct": 0.0
+      },
+      "JUP": {
+        "previous": 0.40779522978475846,
+        "new": 0.39894572206453094,
+        "change_pct": -2.17
+      },
+      "JitoSOL": {
+        "previous": 0.28713053056728477,
+        "new": 0.30845360824742274,
+        "change_pct": 7.43
+      },
+      "KMNO": {
+        "previous": 0.4901207464324917,
+        "new": 0.48669201520912564,
+        "change_pct": -0.7
+      },
+      "ORCA": {
+        "previous": 0.7095980311730927,
+        "new": 0.7095980311730927,
+        "change_pct": 0.0
+      },
+      "PENGU": {
+        "previous": 0.6902953586497891,
+        "new": 0.6795138888888888,
+        "change_pct": -1.56
+      },
+      "POPCAT": {
+        "previous": 0.5465682862313797,
+        "new": 0.5465682862313797,
+        "change_pct": 0.0
+      },
+      "PYTH": {
+        "previous": 0.42113777298463195,
+        "new": 0.42113777298463195,
+        "change_pct": 0.0
+      },
+      "RAY": {
+        "previous": 0.5181538461538462,
+        "new": 0.504930966469428,
+        "change_pct": -2.55
+      },
+      "RENDER": {
+        "previous": 0.3983914209115281,
+        "new": 0.3983914209115281,
+        "change_pct": 0.0
+      },
+      "SOL": {
+        "previous": 0.2942005165531816,
+        "new": 0.29012600702334224,
+        "change_pct": -1.38
+      },
+      "STABLE": {
+        "previous": 0.01,
+        "new": 0.01,
+        "change_pct": 0.0
+      },
+      "TNSR": {
+        "previous": 0.5087507543753773,
+        "new": 0.5152229424474564,
+        "change_pct": 1.27
+      },
+      "W": {
+        "previous": 0.45071982281284595,
+        "new": 0.45071982281284595,
+        "change_pct": 0.0
+      },
+      "WIF": {
+        "previous": 0.5070106561974201,
+        "new": 0.5070106561974201,
+        "change_pct": 0.0
+      },
+      "mSOL": {
+        "previous": 0.33306922435362807,
+        "new": 0.35475395867357806,
+        "change_pct": 6.51
+      }
+    }
+  },
+  "stamp": "20270101_060525_sol-v2_prior_2027-01-01",
+  "issued_utc": "2027-01-01T06:05:25Z",
+  "addendum_hash_recipe": {
+    "call": "prereg_hash.canonical_row_hash(artifact, exclude=('addendum_hash',))",
+    "canonicalization": "RFC-8785 JCS (jcs.canonicalize)",
+    "digest": "sha256",
+    "excluded_fields": [
+      "addendum_hash"
+    ],
+    "tooling": "prereg_common/prereg_hash.py"
+  },
+  "addendum_hash": "sha256:be45c793db00b5a62824859090d069ae8ece688157da95f6ec3e3fe09f45605f"
+}
