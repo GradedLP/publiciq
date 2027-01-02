@@ -1,0 +1,270 @@
+{
+  "addendum_hash": "sha256:033fe02060ac73a8c63354bd96f87e32816a04a6e4313ec2f211471d2bf53535",
+  "addendum_hash_recipe": {
+    "canonicalization": "RFC-8785 JCS (jcs.canonicalize)",
+    "digest": "sha256",
+    "excluded_fields": [
+      "addendum_hash"
+    ],
+    "independent_recipe": "python -c \"import json,hashlib,jcs;d=json.load(open('<this file>'));d.pop('addendum_hash');print('sha256:'+hashlib.sha256(jcs.canonicalize(d)).hexdigest())\""
+  },
+  "artifact": "prereg_avax_v2_verdict",
+  "chain": "avax-v2",
+  "cites_family_addendum": {
+    "addendum_hash": "sha256:3680f6513dbdd712ea738f49a6cdc762ae2e77087ba196d54ae375c85449a740",
+    "artifact": "prereg/disclosures/20260928_162719_breach_probability_family_addendum_1_confident_calls.json"
+  },
+  "cites_family_addendum_2": {
+    "addendum_hash": "sha256:4862b8edae3ab7b6023d51fca8e814ccd7077f3d09a257a040c4479ff6942fe5",
+    "artifact": "prereg/disclosures/20261002_172236_breach_probability_family_addendum_2_drained_pools.json",
+    "effective_from_freeze_day": "2026-10-04"
+  },
+  "cites_family_addendum_3": {
+    "addendum_hash": "sha256:9c48db78d8e54cc8618b491784b3770675846f1d5541d9d33e58f64cd57a7d7c",
+    "artifact": "prereg/disclosures/20261013_175022_breach_probability_family_addendum_3_skill.json",
+    "effective_from_freeze_day": "2026-10-16"
+  },
+  "cites_standard": "prereg/disclosures/20260925_085128_standing_acceptance_standard_avax_v2_sealed.json",
+  "cites_standard_hash": "sha256:5d27195f6079773f16b0c959d000eb0b55198905b32f1d506114023a0de15cfb",
+  "issued_utc": "2027-01-02T01:55:01Z",
+  "k": 3,
+  "ledger_hash": "e24fec3f84081b0b958c4ebd6d9d83a6ee8455f814e496396ed83dc26a6dcba5",
+  "maturity_ts": 1798761600,
+  "maturity_utc": "2027-01-01T00:00:00Z",
+  "period": [
+    "2026-09-25",
+    "2026-12-17"
+  ],
+  "streams": {
+    "AVAX_POOLS": {
+      "by_model": {
+        "AV-B1": {
+          "gap": -0.0107,
+          "n": 744
+        },
+        "AV-B1-own": {
+          "gap": 0.1061,
+          "n": 36
+        },
+        "AV-B1-x": {
+          "gap": -0.1101,
+          "n": 935
+        }
+      },
+      "by_pair_class": {
+        "CROSS": {
+          "gap": -0.1101,
+          "n": 935
+        },
+        "USD": {
+          "gap": -0.0053,
+          "n": 780
+        }
+      },
+      "confident_calls": {
+        "effective_from_freeze_day": "2026-09-29",
+        "groups": {
+          "w05": {
+            "confident_breach": {
+              "ci": [
+                0.0045,
+                0.0054
+              ],
+              "expected": 171.144,
+              "gap": 0.005,
+              "n": 172,
+              "outcomes": 172
+            }
+          },
+          "w35": {
+            "confident_safe": {
+              "ci": [
+                -0.0031,
+                0.0098
+              ],
+              "expected": 0.862,
+              "gap": 0.0004,
+              "n": 315,
+              "outcomes": 1
+            }
+          }
+        },
+        "n_matured_days_since": 80
+      },
+      "deciding_condition": "83 matured days < 84; a width's 95% CI is not inside the tolerance",
+      "groups": {
+        "w05": {
+          "brier": 0.10517,
+          "brier_skill_vs_climatology": 0.0152,
+          "ci95": [
+            -0.2725,
+            0.0285
+          ],
+          "ci99": [
+            -0.3299,
+            0.0514
+          ],
+          "gap": -0.0842,
+          "n": 584,
+          "n_informative": 406,
+          "reliability": [
+            {
+              "bin": [
+                0.8,
+                1.0
+              ],
+              "freq": 0.8784,
+              "mean_p": 0.9355,
+              "n": 584
+            }
+          ]
+        },
+        "w15": {
+          "brier": 0.17412,
+          "brier_skill_vs_climatology": 0.1304,
+          "ci95": [
+            -0.1651,
+            0.0221
+          ],
+          "ci99": [
+            -0.1938,
+            0.0452
+          ],
+          "gap": -0.0987,
+          "n": 567,
+          "n_informative": 567,
+          "reliability": [
+            {
+              "bin": [
+                0,
+                0.2
+              ],
+              "freq": 0.3855,
+              "mean_p": 0.1535,
+              "n": 83
+            },
+            {
+              "bin": [
+                0.2,
+                0.4
+              ],
+              "freq": 0.0619,
+              "mean_p": 0.2849,
+              "n": 307
+            },
+            {
+              "bin": [
+                0.6,
+                0.8
+              ],
+              "freq": 0.5697,
+              "mean_p": 0.6183,
+              "n": 165
+            },
+            {
+              "bin": [
+                0.8,
+                1.0
+              ],
+              "freq": 1.0,
+              "mean_p": 0.8928,
+              "n": 12
+            }
+          ]
+        },
+        "w35": {
+          "brier": 0.01114,
+          "brier_skill_vs_climatology": 0.2033,
+          "ci95": [
+            -0.1062,
+            -0.0683
+          ],
+          "ci99": [
+            -0.1104,
+            -0.0596
+          ],
+          "gap": -0.0758,
+          "n": 564,
+          "n_informative": 237,
+          "reliability": [
+            {
+              "bin": [
+                0,
+                0.2
+              ],
+              "freq": 0.0018,
+              "mean_p": 0.0387,
+              "n": 552
+            },
+            {
+              "bin": [
+                0.2,
+                0.4
+              ],
+              "freq": 0.4444,
+              "mean_p": 0.3583,
+              "n": 9
+            },
+            {
+              "bin": [
+                0.4,
+                0.6
+              ],
+              "freq": 1.0,
+              "mean_p": 0.4142,
+              "n": 3
+            }
+          ]
+        }
+      },
+      "n_items": 1715,
+      "n_matured_days": 83,
+      "period": [
+        "2026-09-25",
+        "2026-12-17"
+      ],
+      "skill": {
+        "ci95": [
+          -0.0263,
+          0.1234
+        ],
+        "ci99": [
+          -0.0666,
+          0.1359
+        ],
+        "deciding_condition": "63 matured days since 2026-10-16 < 84",
+        "effective_from_freeze_day": "2026-10-16",
+        "n_items": 1319,
+        "n_matured_days_since": 63,
+        "result": "SKILL UNTESTED",
+        "skill": 0.1058,
+        "strata": {
+          "w05": {
+            "brier": 0.11371,
+            "brier_climatology": 0.11335,
+            "n": 445,
+            "outcome_rate": 0.8697,
+            "skill": -0.0031
+          },
+          "w15": {
+            "brier": 0.18493,
+            "brier_climatology": 0.21747,
+            "n": 438,
+            "outcome_rate": 0.3196,
+            "skill": 0.1496
+          },
+          "w35": {
+            "brier": 0.01309,
+            "brier_climatology": 0.01801,
+            "n": 436,
+            "outcome_rate": 0.0183,
+            "skill": 0.2732
+          }
+        }
+      },
+      "standard_id": "standing_acceptance_standard_avax_v2",
+      "stream": "AVAX_POOLS",
+      "verdict": "UNTESTED"
+    }
+  }
+}
