@@ -1,0 +1,310 @@
+{
+  "addendum_hash": "sha256:0417b3f94e1b97da4e3dcc91db52185d9a37162c6513287748c8fda53fad2415",
+  "addendum_hash_recipe": {
+    "canonicalization": "RFC-8785 JCS (jcs.canonicalize)",
+    "digest": "sha256",
+    "excluded_fields": [
+      "addendum_hash"
+    ],
+    "independent_recipe": "python -c \"import json,hashlib,jcs;d=json.load(open('<this file>'));d.pop('addendum_hash');print('sha256:'+hashlib.sha256(jcs.canonicalize(d)).hexdigest())\""
+  },
+  "artifact": "prereg_sui_v2_verdict",
+  "chain": "sui-v2",
+  "cites_family_addendum": {
+    "addendum_hash": "sha256:3680f6513dbdd712ea738f49a6cdc762ae2e77087ba196d54ae375c85449a740",
+    "artifact": "prereg/disclosures/20260928_162719_breach_probability_family_addendum_1_confident_calls.json"
+  },
+  "cites_family_addendum_2": {
+    "addendum_hash": "sha256:4862b8edae3ab7b6023d51fca8e814ccd7077f3d09a257a040c4479ff6942fe5",
+    "artifact": "prereg/disclosures/20261002_172236_breach_probability_family_addendum_2_drained_pools.json",
+    "effective_from_freeze_day": "2026-10-04"
+  },
+  "cites_family_addendum_3": {
+    "addendum_hash": "sha256:9c48db78d8e54cc8618b491784b3770675846f1d5541d9d33e58f64cd57a7d7c",
+    "artifact": "prereg/disclosures/20261013_175022_breach_probability_family_addendum_3_skill.json",
+    "effective_from_freeze_day": "2026-10-16"
+  },
+  "cites_standard": "prereg/disclosures/20260925_085128_standing_acceptance_standard_sui_v2_sealed.json",
+  "cites_standard_hash": "sha256:f9961a9a4b6bdb93e77e7ce7c696bdc209ac0f7bc76dcaf2fb338e5119f7c345",
+  "issued_utc": "2027-01-02T01:45:01Z",
+  "k": 3,
+  "ledger_hash": "370bf9b63c91a23be348d03bfba8d6919f47c007ee4c63db2e419cbf526ab915",
+  "maturity_ts": 1798761600,
+  "maturity_utc": "2027-01-01T00:00:00Z",
+  "period": [
+    "2026-09-25",
+    "2026-12-17"
+  ],
+  "streams": {
+    "SUI_POOLS": {
+      "by_model": {
+        "SV-B1": {
+          "gap": -0.0667,
+          "n": 2318
+        },
+        "SV-B1-own": {
+          "gap": 0.0711,
+          "n": 459
+        },
+        "SV-B1-x": {
+          "gap": -0.1687,
+          "n": 369
+        }
+      },
+      "confident_calls": {
+        "effective_from_freeze_day": "2026-09-29",
+        "groups": {
+          "w05": {
+            "confident_breach": {
+              "ci": [
+                -0.0243,
+                0.0083
+              ],
+              "expected": 745.04,
+              "gap": -0.0001,
+              "n": 751,
+              "outcomes": 745
+            },
+            "confident_safe": {
+              "expected": 0.0,
+              "gap": 0.0,
+              "n": 12,
+              "outcomes": 0
+            }
+          },
+          "w15": {
+            "confident_safe": {
+              "expected": 0.139,
+              "gap": 0.0775,
+              "n": 24,
+              "outcomes": 2
+            }
+          },
+          "w35": {
+            "confident_safe": {
+              "ci": [
+                -0.0015,
+                0.1562
+              ],
+              "expected": 0.432,
+              "gap": 0.1198,
+              "n": 130,
+              "outcomes": 16
+            }
+          }
+        },
+        "n_matured_days_since": 80
+      },
+      "deciding_condition": "w35: gap -0.136 (breaches LESS often than forecast), 99% CI [-0.173,-0.109]",
+      "groups": {
+        "w05": {
+          "brier": 0.02105,
+          "brier_skill_vs_climatology": 0.1908,
+          "ci95": [
+            -0.0621,
+            0.073
+          ],
+          "ci99": [
+            -0.0861,
+            0.0879
+          ],
+          "gap": 0.0246,
+          "n": 1085,
+          "n_informative": 290,
+          "reliability": [
+            {
+              "bin": [
+                0,
+                0.2
+              ],
+              "freq": 0.0,
+              "mean_p": 0.0,
+              "n": 12
+            },
+            {
+              "bin": [
+                0.2,
+                0.4
+              ],
+              "freq": 1.0,
+              "mean_p": 0.2874,
+              "n": 12
+            },
+            {
+              "bin": [
+                0.8,
+                1.0
+              ],
+              "freq": 0.984,
+              "mean_p": 0.9851,
+              "n": 1061
+            }
+          ]
+        },
+        "w15": {
+          "brier": 0.23179,
+          "brier_skill_vs_climatology": 0.0578,
+          "ci95": [
+            -0.1677,
+            0.0457
+          ],
+          "ci99": [
+            -0.2006,
+            0.07
+          ],
+          "gap": -0.0869,
+          "n": 1044,
+          "n_informative": 1020,
+          "reliability": [
+            {
+              "bin": [
+                0,
+                0.2
+              ],
+              "freq": 0.3529,
+              "mean_p": 0.0423,
+              "n": 34
+            },
+            {
+              "bin": [
+                0.2,
+                0.4
+              ],
+              "freq": 0.3333,
+              "mean_p": 0.3678,
+              "n": 69
+            },
+            {
+              "bin": [
+                0.4,
+                0.6
+              ],
+              "freq": 0.2177,
+              "mean_p": 0.4395,
+              "n": 147
+            },
+            {
+              "bin": [
+                0.6,
+                0.8
+              ],
+              "freq": 0.6667,
+              "mean_p": 0.727,
+              "n": 735
+            },
+            {
+              "bin": [
+                0.8,
+                1.0
+              ],
+              "freq": 0.5254,
+              "mean_p": 0.8296,
+              "n": 59
+            }
+          ]
+        },
+        "w35": {
+          "brier": 0.07701,
+          "brier_skill_vs_climatology": -0.3872,
+          "ci95": [
+            -0.1706,
+            -0.1187
+          ],
+          "ci99": [
+            -0.1726,
+            -0.1088
+          ],
+          "gap": -0.1364,
+          "n": 1017,
+          "n_informative": 883,
+          "reliability": [
+            {
+              "bin": [
+                0,
+                0.2
+              ],
+              "freq": 0.0406,
+              "mean_p": 0.1338,
+              "n": 838
+            },
+            {
+              "bin": [
+                0.2,
+                0.4
+              ],
+              "freq": 0.1355,
+              "mean_p": 0.2444,
+              "n": 155
+            },
+            {
+              "bin": [
+                0.4,
+                0.6
+              ],
+              "freq": 0.1,
+              "mean_p": 0.5617,
+              "n": 10
+            },
+            {
+              "bin": [
+                0.6,
+                0.8
+              ],
+              "freq": 0.2857,
+              "mean_p": 0.6613,
+              "n": 14
+            }
+          ]
+        }
+      },
+      "n_items": 3146,
+      "n_matured_days": 84,
+      "period": [
+        "2026-09-25",
+        "2026-12-17"
+      ],
+      "skill": {
+        "ci95": [
+          -0.1491,
+          0.0717
+        ],
+        "ci99": [
+          -0.1838,
+          0.1001
+        ],
+        "deciding_condition": "63 matured days since 2026-10-16 < 84",
+        "effective_from_freeze_day": "2026-10-16",
+        "n_items": 2456,
+        "n_matured_days_since": 63,
+        "result": "SKILL UNTESTED",
+        "skill": -0.0278,
+        "strata": {
+          "w05": {
+            "brier": 0.02666,
+            "brier_climatology": 0.0328,
+            "n": 854,
+            "outcome_rate": 0.966,
+            "skill": 0.1874
+          },
+          "w15": {
+            "brier": 0.23704,
+            "brier_climatology": 0.24708,
+            "n": 814,
+            "outcome_rate": 0.5541,
+            "skill": 0.0406
+          },
+          "w35": {
+            "brier": 0.07931,
+            "brier_climatology": 0.05272,
+            "n": 788,
+            "outcome_rate": 0.0558,
+            "skill": -0.5045
+          }
+        }
+      },
+      "standard_id": "standing_acceptance_standard_sui_v2",
+      "stream": "SUI_POOLS",
+      "verdict": "EVIDENCE AGAINST"
+    }
+  }
+}
